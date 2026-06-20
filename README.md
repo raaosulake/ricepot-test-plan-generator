@@ -73,12 +73,6 @@ npm run build
 - Vercel CLI installed: `npm i -g vercel`
 - GitHub repository (optional but recommended)
 
-### Deploy via CLI
-
-```bash
-vercel --token 
-```
-
 ### Deploy via GitHub
 
 1. Push code to GitHub repository
